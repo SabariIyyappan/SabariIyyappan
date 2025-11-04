@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @SabariIyyappan D, AI Enthusiast..!
-- 👀 I’m interested in learning and working on every facets of Artificial Intelligence like Data Science, ML, DL and more. 
+- 👀 I’m interested in learning and working on every facets of Artificial Intelligence like Data Science, ML, DL, RL and more. 
 
-  Currently working on machine learning and deep learning projects.
+  Currently working on ML Research and Quant math projects!
 
   Feel free to look at my repositories and don't forget to star the ones you like!
 
