@@ -1,9 +1,5 @@
-- 👋 Hi, I’m @SabariIyyappan D, AI Enthusiast..!
-- 👀 I’m interested in learning and working on every facets of Artificial Intelligence like Data Science, ML, DL, RL and more. 
-
-  Currently working on ML Research and Quant math projects!
-
-  Feel free to look at my repositories and don't forget to star the ones you like!
+- 👋 Hi, I’m @SabariIyyappan Duraipandian
+- 👀 Building cool personal AI software projects alongside ML Research. ML > DL > RL!!
 
 <!---
 SabariIyyappan/SabariIyyappan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
